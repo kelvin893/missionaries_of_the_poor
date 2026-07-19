@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Missionaries of the Poor | Good Shepherds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <i class="fas fa-hands-helping"></i>
+        <span>MOP Good Shepherds</span>
+      </div>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link active">HOME</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+        <a href="contact.html" class="nav-link">CONTACT</a>
+        <a href="admin.html" class="nav-link admin-nav-btn"><i class="fas fa-camera"></i> ADMIN</a>
+        <a href="donation.html" class="nav-link donate-nav-btn"><i class="fas fa-heart"></i> DONATE</a>
+      </div>
+    </div>
+  </nav>
+
+
+
+
+  <!-- HERO -->
+  <section class="page-hero home-hero">
+    <div class="container">
+      <div class="hero-badge"><i class="fas fa-child"></i> Serving Since 2007</div>
+      <h1>Hope & Healing<br>for Every Child</h1>
+      <p>Physical therapy, rehabilitation and unconditional love — transforming lives daily in Nairobi, Kenya.</p>
+      <a href="donation.html" class="hero-cta"><i class="fas fa-hand-holding-heart"></i> Support a Child</a>
+    </div>
+  </section>
+
+
+
+
+  <!-- ABOUT + CAROUSEL -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="grid-2">
+        <div class="mission-text">
+          <span class="section-badge"><i class="fas fa-child"></i> Our Mission</span>
+          <h2>Rebuilding Futures<br>with Compassion</h2>
+          <p>Missionaries of the Poor Good Shepherds provide specialized pediatric rehabilitation, occupational therapy, and aquatic programs. We believe every child deserves dignity, mobility, and the chance to thrive.</p>
+          <div class="mission-highlights">
+            <div class="mission-highlight">
+              <div class="mission-highlight-icon"><i class="fas fa-heart"></i></div>
+              <div class="mission-highlight-text">
+                <strong>Compassionate Care</strong>
+                <span>Every child treated with dignity and unconditional love</span>
+              </div>
+            </div>
+            <div class="mission-highlight">
+              <div class="mission-highlight-icon"><i class="fas fa-wheelchair"></i></div>
+              <div class="mission-highlight-text">
+                <strong>Specialized Therapy</strong>
+                <span>Physical, occupational, and aquatic rehabilitation programs</span>
+              </div>
+            </div>
+            <div class="mission-highlight">
+              <div class="mission-highlight-icon"><i class="fas fa-users"></i></div>
+              <div class="mission-highlight-text">
+                <strong>Community Outreach</strong>
+                <span>Supporting 120+ learners and 64 elderly women in need</span>
+              </div>
+            </div>
+          </div>
+          <a href="about.html" class="btn-outline">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="carousel-wrapper">
+          <div class="carousel-container" id="homeCarousel">
+            <div class="carousel-track-container">
+              <ul class="carousel-track" id="carouselTrack">
+                <!-- Slides loaded dynamically from gallery API -->
+              </ul>
+            </div>
+            <button class="carousel-btn btn-left" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn btn-right" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+          </div>
+          <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- SERVICES -->
+  <section class="section-padding services-section-bg">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-badge"><i class="fas fa-stethoscope"></i> What We Offer</span>
+        <h2>Our Therapeutic Services</h2>
+        <p>Specialized care tailored to each child's unique journey toward independence and dignity</p>
+      </div>
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="service-icon-wrap"><i class="fas fa-hand-peace"></i></div>
+          <h3>Early Intervention</h3>
+          <p>Identifying developmental needs before age 3 for significantly better long-term outcomes.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-wrap"><i class="fas fa-home"></i></div>
+          <h3>Home-Based Therapy</h3>
+          <p>Comfortable, familiar sessions delivered in the child's natural home environment.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-wrap"><i class="fas fa-laptop-medical"></i></div>
+          <h3>Adaptive Equipment</h3>
+          <p>Custom wheelchairs, walkers, and assistive technology for greater independence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POSTED PHOTOS — 2-row horizontal gallery -->
+  <section class="section-padding posted-section">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-badge"><i class="fas fa-images"></i> Life at Good Shepherds</span>
+        <h2>Moments That Move the Heart</h2>
+        <p>Every smile tells a story — scroll left or right to discover more glimpses of hope, healing, and joy</p>
+      </div>
+      <div class="posted-gallery-wrap">
+        <button type="button" class="posted-scroll-btn posted-scroll-left" id="postedScrollLeft" aria-label="Scroll photos left">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="posted-gallery-scroll" id="postedGalleryScroll">
+          <div class="posted-gallery-grid" id="postedGalleryGrid"></div>
+        </div>
+        <button type="button" class="posted-scroll-btn posted-scroll-right" id="postedScrollRight" aria-label="Scroll photos right">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo">
+          <h3><i class="fas fa-dove"></i> MOP Good Shepherds</h3>
+          <p>Transforming children with special needs through love, therapy, and dignity since 2007.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+          <img src="images/LOGO.png" alt="MOP Good Shepherds logo" class="brand-logo" onerror="this.style.display='none'">
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i>Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i>About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i>Contact</a></li>
+            <li><a href="donation.html"><i class="fas fa-chevron-right"></i>Donate Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Kangundo Rd, Ruai Chokaa, Kenya</li>
+            <li><i class="fas fa-phone-alt"></i> +254 (0) 700 000 000</li>
+            <li><i class="fas fa-envelope"></i> hello@mopgoodshepherds.org</li>
+          </ul>
+        </div>
+        <div class="footer-col footer-promise">
+          <h4>Our Promise</h4>
+          <p>"Every child, regardless of ability, is a masterpiece of hope."</p>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2026 Missionaries of the Poor Good Shepherds — Compassion in action | All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

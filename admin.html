@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | MOP Good Shepherds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-body">
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <i class="fas fa-shield-halved"></i>
+        <span>Admin Panel</span>
+      </div>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link"><i class="fas fa-home"></i> View Site</a>
+        <a href="admin.html" class="nav-link admin-nav-btn active"><i class="fas fa-camera"></i> ADMIN</a>
+        <button type="button" class="btn-outline admin-logout-btn" id="logoutBtn" hidden>
+          <i class="fas fa-sign-out-alt"></i> Logout
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="admin-main container">
+
+    <!-- Login -->
+    <section class="admin-card" id="loginSection">
+      <div class="admin-card-header">
+        <i class="fas fa-lock"></i>
+        <div>
+          <h1>Admin Login</h1>
+          <p>Sign in to upload or delete gallery photos.</p>
+        </div>
+      </div>
+      <form id="loginForm" class="admin-form">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" autocomplete="username" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" autocomplete="current-password" required>
+        </div>
+        <p class="admin-error" id="loginError" hidden></p>
+        <button type="submit" class="btn-primary admin-submit-btn">
+          <i class="fas fa-right-to-bracket"></i> Sign In
+        </button>
+      </form>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboardSection" hidden>
+      <div class="admin-page-header">
+        <div>
+          <h1>Gallery Manager</h1>
+          <p>Upload new photos or remove ones you no longer need. Default site photos are protected.</p>
+        </div>
+      </div>
+
+      <div class="admin-grid">
+        <div class="admin-card">
+          <h2><i class="fas fa-cloud-upload-alt"></i> Upload Photos</h2>
+          <form id="uploadForm" class="admin-form">
+            <div class="form-group">
+              <label for="photos">Select images</label>
+              <input type="file" id="photos" name="photos" accept="image/jpeg,image/png,image/gif,image/webp" multiple required>
+              <small class="admin-hint">JPG, PNG, GIF, or WebP — up to 8 MB each</small>
+            </div>
+            <div class="form-group">
+              <label for="uploadTitle">Title</label>
+              <input type="text" id="uploadTitle" placeholder="e.g. Therapy Session">
+            </div>
+            <div class="form-group">
+              <label for="uploadCaption">Caption</label>
+              <input type="text" id="uploadCaption" placeholder="Short description shown on the carousel">
+            </div>
+            <div class="form-group">
+              <label for="uploadAlt">Alt text</label>
+              <input type="text" id="uploadAlt" placeholder="Describe the image for accessibility">
+            </div>
+            <p class="admin-error" id="uploadError" hidden></p>
+            <p class="admin-success" id="uploadSuccess" hidden></p>
+            <button type="submit" class="btn-primary admin-submit-btn" id="uploadBtn">
+              <i class="fas fa-upload"></i> Upload
+            </button>
+          </form>
+        </div>
+
+        <div class="admin-card admin-card-wide">
+          <div class="admin-card-toolbar">
+            <h2><i class="fas fa-images"></i> Current Gallery</h2>
+            <span class="admin-count" id="imageCount">0 photos</span>
+          </div>
+          <p class="admin-status" id="galleryStatus">Loading gallery…</p>
+          <div class="admin-gallery-grid" id="galleryGrid"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

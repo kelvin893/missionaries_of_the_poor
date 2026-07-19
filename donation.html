@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate | Transform a Child's Life — MOP Good Shepherds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <i class="fas fa-hands-helping"></i>
+        <span>MOP Good Shepherds</span>
+      </div>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+        <a href="contact.html" class="nav-link">CONTACT</a>
+        <a href="admin.html" class="nav-link admin-nav-btn"><i class="fas fa-camera"></i> ADMIN</a>
+        <a href="donation.html" class="nav-link active donate-nav-btn"><i class="fas fa-heart"></i> DONATE</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="donation-hero">
+    <div class="container">
+      <div class="hero-badge"><i class="fas fa-heart"></i> Make a Difference</div>
+      <h1>Your Gift Heals<br>& Empowers</h1>
+      <p>Every donation provides therapy, adaptive equipment, and hope for children who need it most.</p>
+      <a href="#donationForm" class="hero-cta"><i class="fas fa-hand-holding-heart"></i> Donate Now</a>
+    </div>
+  </section>
+
+  <!-- DONATION SECTION -->
+  <section class="donation-section" id="donationForm">
+    <div class="container">
+      <div class="donation-layout">
+
+        <!-- LEFT: Donation form -->
+        <div class="donation-card">
+          <h2>Choose Your Donation</h2>
+          <p class="sub">100% of proceeds support pediatric rehabilitation programs.</p>
+
+          <!-- Preset amounts -->
+          <div class="amount-grid">
+            <button class="amount-btn" data-amount="500">KSh 500</button>
+            <button class="amount-btn" data-amount="1000">KSh 1,000</button>
+            <button class="amount-btn" data-amount="2500">KSh 2,500</button>
+            <button class="amount-btn" data-amount="5000">KSh 5,000</button>
+          </div>
+
+          <div class="donation-field">
+            <label for="customAmount">Custom Amount (KSh)</label>
+            <input type="number" id="customAmount" placeholder="Enter your own amount" min="1">
+          </div>
+          <div class="donation-field">
+            <label for="donorName">Full Name</label>
+            <input type="text" id="donorName" placeholder="Your full name">
+          </div>
+          <div class="donation-field">
+            <label for="donorEmail">Email Address</label>
+            <input type="email" id="donorEmail" placeholder="you@example.com">
+          </div>
+
+          <!-- Payment method -->
+          <p style="font-weight:700;font-size:0.88rem;color:#475569;margin-bottom:10px;">Payment Method</p>
+          <div class="payment-toggle">
+            <label class="pay-option active" id="mpesaOption">
+              <input type="radio" name="paymentMethod" value="mpesa" checked>
+              <i class="fas fa-mobile-alt"></i> M-Pesa
+            </label>
+            <label class="pay-option" id="cardOption">
+              <input type="radio" name="paymentMethod" value="card">
+              <i class="fas fa-credit-card"></i> Card
+            </label>
+          </div>
+
+          <!-- M-Pesa fields -->
+          <div id="mpesaFields">
+            <div class="donation-field">
+              <label for="mpesaPhone">M-Pesa Phone Number</label>
+              <input type="tel" id="mpesaPhone" placeholder="e.g. 2547XXXXXXXX">
+            </div>
+          </div>
+
+          <!-- Card fields -->
+          <div id="cardFields" style="display:none;">
+            <div class="donation-field">
+              <label for="cardNumber">Card Number</label>
+              <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+              <div class="donation-field">
+                <label for="cardExpiry">Expiry Date</label>
+                <input type="text" id="cardExpiry" placeholder="MM / YY" maxlength="7">
+              </div>
+              <div class="donation-field">
+                <label for="cardCVC">CVC</label>
+                <input type="text" id="cardCVC" placeholder="123" maxlength="4">
+              </div>
+            </div>
+          </div>
+
+          <button class="donate-submit-btn" id="donateSubmit">
+            <i class="fas fa-heart"></i> Complete Donation
+          </button>
+
+          <p class="donation-note">
+            <i class="fas fa-lock"></i> Secured & encrypted. Your information is safe with us.
+          </p>
+        </div>
+
+        <!-- RIGHT: Impact sidebar -->
+        <div class="impact-sidebar">
+          <div class="impact-card">
+            <h4><i class="fas fa-star" style="color:#facc15;margin-right:8px;"></i>Your Impact</h4>
+            <div class="impact-item">
+              <div class="impact-icon"><i class="fas fa-wheelchair"></i></div>
+              <div class="impact-text">
+                <strong>KSh 500</strong>
+                <span>Provides therapy materials for one session</span>
+              </div>
+            </div>
+            <div class="impact-item">
+              <div class="impact-icon"><i class="fas fa-heartbeat"></i></div>
+              <div class="impact-text">
+                <strong>KSh 1,000</strong>
+                <span>Funds a full week of occupational therapy</span>
+              </div>
+            </div>
+            <div class="impact-item">
+              <div class="impact-icon"><i class="fas fa-child"></i></div>
+              <div class="impact-text">
+                <strong>KSh 2,500</strong>
+                <span>Covers a month of nutritional support</span>
+              </div>
+            </div>
+            <div class="impact-item">
+              <div class="impact-icon"><i class="fas fa-hand-holding-heart"></i></div>
+              <div class="impact-text">
+                <strong>KSh 5,000</strong>
+                <span>Sponsors adaptive equipment for one child</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="impact-card">
+            <h4><i class="fas fa-shield-alt" style="color:#22c55e;margin-right:8px;"></i>Why Trust Us</h4>
+            <div class="trust-badges">
+              <div class="trust-badge"><i class="fas fa-check-circle"></i> Registered charitable institution</div>
+              <div class="trust-badge"><i class="fas fa-check-circle"></i> 100% funds go to children</div>
+              <div class="trust-badge"><i class="fas fa-check-circle"></i> Transparent annual reports</div>
+              <div class="trust-badge"><i class="fas fa-check-circle"></i> Secure payment processing</div>
+              <div class="trust-badge"><i class="fas fa-check-circle"></i> Operating since 2007</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo">
+          <h3><i class="fas fa-dove"></i> MOP Good Shepherds</h3>
+          <p>Transforming children with special needs through love, therapy, and dignity since 2007.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+          <img src="images/LOGO.png" alt="MOP Good Shepherds logo" class="brand-logo" onerror="this.style.display='none'">
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i>Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i>About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i>Contact</a></li>
+            <li><a href="donation.html"><i class="fas fa-chevron-right"></i>Donate Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Kangundo Rd, Ruai Chokaa, Kenya</li>
+            <li><i class="fas fa-phone-alt"></i> +254 (0) 700 000 000</li>
+            <li><i class="fas fa-envelope"></i> hello@mopgoodshepherds.org</li>
+          </ul>
+        </div>
+        <div class="footer-col footer-promise">
+          <h4>Our Promise</h4>
+          <p>"Every child, regardless of ability, is a masterpiece of hope."</p>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2026 Missionaries of the Poor Good Shepherds — Compassion in action | All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

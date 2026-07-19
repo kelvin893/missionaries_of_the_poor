@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | MOP Good Shepherds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <i class="fas fa-hands-helping"></i>
+        <span>MOP Good Shepherds</span>
+      </div>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="about.html" class="nav-link active">ABOUT</a>
+        <a href="contact.html" class="nav-link">CONTACT</a>
+        <a href="admin.html" class="nav-link admin-nav-btn"><i class="fas fa-camera"></i> ADMIN</a>
+        <a href="donation.html" class="nav-link donate-nav-btn"><i class="fas fa-heart"></i> DONATE</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="page-hero about-hero">
+    <div class="container">
+      <div class="hero-badge"><i class="fas fa-dove"></i> Our Story</div>
+      <h1>Rooted in Faith,<br>Driven by Love</h1>
+      <p>Serving children with intellectual and physical challenges since 2007 — with dignity, compassion, and hope.</p>
+    </div>
+  </section>
+
+  <!-- MAIN ABOUT CONTENT -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="about-main-grid">
+
+        <!-- LEFT: Text content -->
+        <div class="about-text-card">
+          <h2>Missionaries of the Poor</h2>
+          <p>MoP is a Catholic charitable institution founded in 1981 by Fr. Richard, a Jesuit Priest inspired by St. Mother Teresa of Calcutta.</p>
+          <p>Currently we have homes and facilities in India, Philippines, Haiti, North Carolina, Indonesia, East Timor, Trinidad, Uganda and Kenya.</p>
+          <p>The Kenya Chapter was opened in 2007 and is located along Kangundo Road, Ruai Chokaa — within the jurisdiction of St. Monica Parish in Njiru.</p>
+
+          <div class="about-quote">
+            ✝️ The Work of the Poor is the Work of Christ.
+          </div>
+
+          <h3>Good Shepherd Children's Home</h3>
+          <p>The Good Shepherd Orphanage home in Kenya cares for 58 special children — all boys with different disabilities, aged between 5 and 24 years.</p>
+          <p>The children live with the following conditions:</p>
+          <ul>
+            <li>Autism</li>
+            <li>Cerebral palsy</li>
+            <li>Mental retardation</li>
+            <li>Down syndrome</li>
+            <li>Physical disabilities</li>
+          </ul>
+          <p>The orphanage receives children from recommendations by Small Christian Communities, the Police Service, and community members in the locality.</p>
+          <p>The orphanage also has an outreach ministry of 120 school-going learners from extremely poor families and 64 elderly poor women.</p>
+          <p>The orphanage depends entirely on donations from well-wishers.</p>
+        </div>
+
+        <!-- RIGHT: 3D tilt-on-hover image panel -->
+        <div class="about-image-panel" id="aboutImagePanel">
+          <div class="about-image-tilt" id="imageTilt">
+            <img id="scrollingImage"
+                 src="images/childrens home images (1).jpg"
+                 alt="Care team and children at Good Shepherds Home"
+                 onerror="this.src='https://placehold.co/800x600/0f3b5f/ffffff?text=Good+Shepherds+Home'">
+          </div>
+        </div>
+
+      </div>
+
+      <!-- STATS -->
+      <div class="about-stats" id="statsTrigger">
+        <div class="stat">
+          <i class="fas fa-smile"></i>
+          <h3><span class="stat-value" data-target="98">0</span><span>%</span></h3>
+          <p>Family satisfaction rate</p>
+        </div>
+        <div class="stat">
+          <i class="fas fa-chalkboard-user"></i>
+          <h3><span class="stat-value" data-target="15">0</span><span>+</span></h3>
+          <p>Specialized therapists</p>
+        </div>
+        <div class="stat">
+          <i class="fas fa-hand-holding-heart"></i>
+          <h3><span class="stat-value" data-target="500">0</span><span>+</span></h3>
+          <p>Children served annually</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo">
+          <h3><i class="fas fa-dove"></i> MOP Good Shepherds</h3>
+          <p>Transforming children with special needs through love, therapy, and dignity since 2007.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+          <img src="images/LOGO.png" alt="MOP Good Shepherds logo" class="brand-logo" onerror="this.style.display='none'">
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i>Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i>About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i>Contact</a></li>
+            <li><a href="donation.html"><i class="fas fa-chevron-right"></i>Donate Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Kangundo Rd, Ruai Chokaa, Kenya</li>
+            <li><i class="fas fa-phone-alt"></i> +254 (0) 700 000 000</li>
+            <li><i class="fas fa-envelope"></i> hello@mopgoodshepherds.org</li>
+          </ul>
+        </div>
+        <div class="footer-col footer-promise">
+          <h4>Our Promise</h4>
+          <p>"Every child, regardless of ability, is a masterpiece of hope."</p>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2026 Missionaries of the Poor Good Shepherds — Compassion in action | All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

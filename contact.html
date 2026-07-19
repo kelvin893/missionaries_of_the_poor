@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | MOP Good Shepherds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <i class="fas fa-hands-helping"></i>
+        <span>MOP Good Shepherds</span>
+      </div>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+        <a href="contact.html" class="nav-link active">CONTACT</a>
+        <a href="admin.html" class="nav-link admin-nav-btn"><i class="fas fa-camera"></i> ADMIN</a>
+        <a href="donation.html" class="nav-link donate-nav-btn"><i class="fas fa-heart"></i> DONATE</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="page-hero contact-hero">
+    <div class="container">
+      <div class="hero-badge"><i class="fas fa-envelope-open-text"></i> Get In Touch</div>
+      <h1>We'd Love to<br>Hear From You</h1>
+      <p>Whether you want to volunteer, donate, or simply learn more — our team is ready to welcome you.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- FORM -->
+        <div class="contact-form-card">
+          <h3><i class="fas fa-paper-plane" style="color:#2563eb;margin-right:10px;"></i>Send Us a Message</h3>
+          <div class="form-group">
+            <label for="contactName">Full Name</label>
+            <input type="text" id="contactName" placeholder="Your full name">
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label for="contactSubject">Subject</label>
+            <input type="text" id="contactSubject" placeholder="How can we help?">
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" rows="5" placeholder="Tell us more..."></textarea>
+          </div>
+          <button class="btn-primary" style="width:100%;justify-content:center;padding:14px;">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+        </div>
+
+        <!-- INFO -->
+        <div class="contact-info-card">
+          <h3><i class="fas fa-location-dot" style="color:#2563eb;margin-right:10px;"></i>Find Us</h3>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-detail-text">
+              <strong>Address</strong>
+              <span>Kangundo Road, Ruai Chokaa, Nairobi, Kenya</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-detail-text">
+              <strong>Email</strong>
+              <span>hello@mopgoodshepherds.org</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-detail-text">
+              <strong>Phone</strong>
+              <span>+254 (0) 700 000 000</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-detail-text">
+              <strong>Office Hours</strong>
+              <span>Monday – Friday, 9:00 AM – 5:00 PM</span>
+            </div>
+          </div>
+
+          <iframe
+            class="map-frame"
+            src="https://maps.google.com/maps?q=Ruai+Nairobi+Kenya&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            title="Our location on Google Maps"
+            loading="lazy">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo">
+          <h3><i class="fas fa-dove"></i> MOP Good Shepherds</h3>
+          <p>Transforming children with special needs through love, therapy, and dignity since 2007.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+          <img src="images/LOGO.png" alt="MOP Good Shepherds logo" class="brand-logo" onerror="this.style.display='none'">
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i>Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i>About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i>Contact</a></li>
+            <li><a href="donation.html"><i class="fas fa-chevron-right"></i>Donate Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Kangundo Rd, Ruai Chokaa, Kenya</li>
+            <li><i class="fas fa-phone-alt"></i> +254 (0) 700 000 000</li>
+            <li><i class="fas fa-envelope"></i> hello@mopgoodshepherds.org</li>
+          </ul>
+        </div>
+        <div class="footer-col footer-promise">
+          <h4>Our Promise</h4>
+          <p>"Every child, regardless of ability, is a masterpiece of hope."</p>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2026 Missionaries of the Poor Good Shepherds — Compassion in action | All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
